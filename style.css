@@ -1,0 +1,39 @@
+.bolani-bolasi{
+    height: 100px;
+    width: 100px;
+    position: relative;
+    left: 0px;
+    background-color: red;
+    animation: alternate;
+    animation-name: rectangle;
+    animation-duration: 2s;
+    animation-timing-function: linear;
+}
+@keyframes rectangle{
+    0% {
+    left: 0;
+    top: 0;
+    border-radius: 0px;
+    background: red;
+}
+15% {
+    top: 0;
+    left: 300px;
+    background: plum;
+}
+50% {
+    top: 350px;
+    left: 300px;
+    background: #000;
+}
+
+75% {
+    top: 350px;
+    left: 0px;
+    background: orange;
+}
+100% {
+    top: 0;
+    left: 0;
+}
+}
